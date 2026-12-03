@@ -1,0 +1,13 @@
+machine_id,machine_name,factory_id,factory_name,production_line,machine_type,installation_date,machine_status,ideal_units_per_hour
+M001,CNC-01,F01,Pune Plant,LINE-01,CNC,2022-08-02,Active,80
+M002,Assembly-02,F01,Pune Plant,LINE-01,Assembly,2019-02-21,Active,140
+M003,Packaging-03,F01,Pune Plant,LINE-02,Packaging,2020-07-17,Active,90
+M004,Molding-04,F01,Pune Plant,LINE-02,Molding,2020-04-02,Active,90
+M005,CNC-05,F02,Nashik Plant,LINE-03,CNC,2023-02-17,Active,80
+M006,Assembly-06,F02,Nashik Plant,LINE-03,Assembly,2022-10-17,Active,140
+M007,Packaging-07,F02,Nashik Plant,LINE-04,Packaging,2022-01-21,Active,80
+M008,Molding-08,F02,Nashik Plant,LINE-04,Molding,2022-04-24,Active,110
+M009,CNC-09,F03,Aurangabad Plant,LINE-05,CNC,2019-03-07,Active,80
+M010,Assembly-10,F03,Aurangabad Plant,LINE-05,Assembly,2019-07-11,Active,90
+M011,Packaging-11,F03,Aurangabad Plant,LINE-06,Packaging,2020-04-21,Active,120
+M012,Molding-12,F03,Aurangabad Plant,LINE-06,Molding,2022-05-17,Active,80
